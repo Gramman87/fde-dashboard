@@ -43,7 +43,9 @@ export async function answerQuestion(question: string): Promise<QueryResult> {
 
   const stream = client.messages.stream({
     model: MODEL,
-    max_tokens: 1024,
+    // Thinking counts toward max_tokens, so leave room for it; low effort keeps quick questions quick.
+    max_tokens: 2048,
+    output_config: { effort: "low" },
     system: SYSTEM_PROMPT,
     messages: [{ role: "user", content: question }],
   });
