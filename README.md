@@ -34,7 +34,7 @@ The rule-based answers are computed from the data and only cover fixed topics: r
 | Variable | Default | Purpose |
 | -------- | ------- | ------- |
 | `ANTHROPIC_API_KEY` | none | Turns on Claude. |
-| `CLAUDE_MODEL` | `claude-haiku-4-5-20251001` | Model to use. |
+| `CLAUDE_MODEL` | `claude-haiku-5-5` | Model to use. |
 | `CLAUDE_DAILY_LIMIT` | `200` | Claude calls per UTC day. Counted per server instance and reset on a cold start, so also set a spending limit on the key. |
 
 ## Run it

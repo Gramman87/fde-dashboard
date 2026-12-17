@@ -69,7 +69,9 @@ export async function getInsights(now: number = Date.now()): Promise<InsightsRes
   try {
     const response = await client.messages.create({
       model: MODEL,
-      max_tokens: 800,
+      // Thinking counts toward max_tokens, so leave room for it on top of the JSON.
+      max_tokens: 2048,
+      output_config: { effort: "low" },
       system: SYSTEM_PROMPT,
       messages: [{ role: "user", content: "Generate 4 dashboard insights." }],
     });

@@ -8,7 +8,7 @@ export const NOTICES = {
   unavailable: "The live model is unavailable right now, so rule-based logic answered.",
 };
 
-export const MODEL = process.env.CLAUDE_MODEL || "claude-haiku-4-5-20251001";
+export const MODEL = process.env.CLAUDE_MODEL || "claude-haiku-5-5";
 
 export function createClient(): Anthropic | null {
   const apiKey = process.env.ANTHROPIC_API_KEY;
